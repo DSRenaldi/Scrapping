@@ -1,0 +1,6 @@
+/Instagram/dsrenaldi
+.venv
+*.csv
+*.txt
+!Instagram/requirements.txt
+Facebook
